@@ -1,7 +1,8 @@
 # <img width="48" height="48" src="https://img.icons8.com/emoji/48/desktop-computer.png" alt="desktop-computer"/> FRONT END SYLOPER - WIKI
 
 
-CURSO DE FRONTEND CON <img src="https://user-images.githubusercontent.com/72580574/232621721-bb6cd3d0-269e-4cc5-b059-1765d729958c.png"  width="200" alt="logo syloper"/> 
+Curso de FrontEnd con <img src="https://user-images.githubusercontent.com/72580574/232621721-bb6cd3d0-269e-4cc5-b059-1765d729958c.png"  width="180" alt="logo syloper"/> 
+
 ---
 
 - Son **8 módulos**, dentro de la carpeta [**teoria**](https://github.com/eugenia1984/frontend-syloper/tree/main/teoria) está toda la teoría vista en cada uno de los mismos.
